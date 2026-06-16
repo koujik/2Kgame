@@ -1,0 +1,51 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp.*
+.pnpm-debug.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+.pip-wheel-metadata/
+*.egg-info/
+
+# Java / Gradle / Maven
+target/
+build/
+.gradle/
+*.class
+*.jar
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Logs, temp, caches
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+.cache/
+tmp/
+dist/
+
+# Unity / game engine
+Library/
+Temp/
+Obj/
+Build/
+*.unitypackage
